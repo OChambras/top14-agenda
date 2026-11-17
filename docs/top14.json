@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-11-09T20:41:06.256Z",
+ "misAJour": "2026-11-17T04:27:24.796Z",
  "slug": "top14",
  "nom": "Top 14 2026-2027",
  "court": "Top 14",
@@ -2158,16 +2158,16 @@
   },
   {
    "id": "604486",
-   "date": "2027-02-27T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-02-27T20:00Z",
+   "horaireConnu": true,
    "dom": "Racing 92",
    "ext": "Stade Toulousain",
    "sd": null,
    "se": null,
    "fini": false,
    "enCours": false,
-   "stade": "Paris La Defense Arena",
-   "ville": "Nanterre",
+   "stade": "Stade Pierre Mauroy",
+   "ville": "Lille",
    "note": "",
    "poule": "",
    "journee": 18
