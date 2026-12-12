@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-12-12T20:20:08.768Z",
+ "misAJour": "2026-12-12T22:19:25.080Z",
  "slug": "challenge-cup",
  "nom": "Challenge Cup 2026-2027",
  "court": "Challenge Cup",
@@ -111,6 +111,22 @@
    "poule": "Poule B",
    "equipes": [
     {
+     "id": "25986",
+     "equipe": "Toulon",
+     "pts": 8,
+     "j": 2,
+     "g": 2,
+     "n": 0,
+     "p": 0,
+     "pour": 60,
+     "contre": 32,
+     "diff": 28,
+     "bo": 0,
+     "bd": 0,
+     "rang": 1,
+     "forme": "WW"
+    },
+    {
      "id": "25968",
      "equipe": "Ospreys",
      "pts": 8,
@@ -123,7 +139,7 @@
      "diff": 26,
      "bo": 0,
      "bd": 0,
-     "rang": 1,
+     "rang": 2,
      "forme": "WW"
     },
     {
@@ -139,24 +155,8 @@
      "diff": 37,
      "bo": 0,
      "bd": 1,
-     "rang": 2,
-     "forme": "WL"
-    },
-    {
-     "id": "25986",
-     "equipe": "Toulon",
-     "pts": 4,
-     "j": 1,
-     "g": 1,
-     "n": 0,
-     "p": 0,
-     "pour": 27,
-     "contre": 17,
-     "diff": 10,
-     "bo": 0,
-     "bd": 0,
      "rang": 3,
-     "forme": "W"
+     "forme": "WL"
     },
     {
      "id": "25951",
@@ -175,22 +175,6 @@
      "forme": "L"
     },
     {
-     "id": "289460",
-     "equipe": "Black Lion",
-     "pts": 0,
-     "j": 1,
-     "g": 0,
-     "n": 0,
-     "p": 1,
-     "pour": 14,
-     "contre": 39,
-     "diff": -25,
-     "bo": 0,
-     "bd": 0,
-     "rang": 5,
-     "forme": "L"
-    },
-    {
      "id": "289337",
      "equipe": "Vannes",
      "pts": 0,
@@ -203,8 +187,24 @@
      "diff": -38,
      "bo": 0,
      "bd": 0,
-     "rang": 6,
+     "rang": 5,
      "forme": "L"
+    },
+    {
+     "id": "289460",
+     "equipe": "Black Lion",
+     "pts": 0,
+     "j": 2,
+     "g": 0,
+     "n": 0,
+     "p": 2,
+     "pour": 29,
+     "contre": 72,
+     "diff": -43,
+     "bo": 0,
+     "bd": 0,
+     "rang": 6,
+     "forme": "LL"
     }
    ],
    "approximatif": true
@@ -245,22 +245,6 @@
      "forme": "LW"
     },
     {
-     "id": "25916",
-     "equipe": "Castres",
-     "pts": 4,
-     "j": 1,
-     "g": 1,
-     "n": 0,
-     "p": 0,
-     "pour": 18,
-     "contre": 9,
-     "diff": 9,
-     "bo": 0,
-     "bd": 0,
-     "rang": 3,
-     "forme": "W"
-    },
-    {
      "id": "25966",
      "equipe": "Scarlets",
      "pts": 4,
@@ -273,8 +257,40 @@
      "diff": -1,
      "bo": 0,
      "bd": 0,
+     "rang": 3,
+     "forme": "WL"
+    },
+    {
+     "id": "25916",
+     "equipe": "Castres",
+     "pts": 4,
+     "j": 2,
+     "g": 1,
+     "n": 0,
+     "p": 1,
+     "pour": 54,
+     "contre": 61,
+     "diff": -7,
+     "bo": 0,
+     "bd": 0,
      "rang": 4,
      "forme": "WL"
+    },
+    {
+     "id": "25906",
+     "equipe": "Newcastle Falcons",
+     "pts": 4,
+     "j": 2,
+     "g": 1,
+     "n": 0,
+     "p": 1,
+     "pour": 66,
+     "contre": 83,
+     "diff": -17,
+     "bo": 0,
+     "bd": 0,
+     "rang": 5,
+     "forme": "LW"
     },
     {
      "id": "143736",
@@ -289,24 +305,8 @@
      "diff": -31,
      "bo": 0,
      "bd": 1,
-     "rang": 5,
-     "forme": "LL"
-    },
-    {
-     "id": "25906",
-     "equipe": "Newcastle Falcons",
-     "pts": 0,
-     "j": 1,
-     "g": 0,
-     "n": 0,
-     "p": 1,
-     "pour": 14,
-     "contre": 47,
-     "diff": -33,
-     "bo": 0,
-     "bd": 0,
      "rang": 6,
-     "forme": "L"
+     "forme": "LL"
     }
    ],
    "approximatif": true
@@ -527,10 +527,10 @@
    "horaireConnu": true,
    "dom": "Toulon",
    "ext": "Black Lion",
-   "sd": 7,
-   "se": 0,
-   "fini": false,
-   "enCours": true,
+   "sd": 33,
+   "se": 15,
+   "fini": true,
+   "enCours": false,
    "stade": "Stade Mayol",
    "ville": "Toulon",
    "note": "",
@@ -543,10 +543,10 @@
    "horaireConnu": true,
    "dom": "Newcastle Falcons",
    "ext": "Castres",
-   "sd": 12,
-   "se": 3,
-   "fini": false,
-   "enCours": true,
+   "sd": 52,
+   "se": 36,
+   "fini": true,
+   "enCours": false,
    "stade": "Kingston Park",
    "ville": "Newcastle",
    "note": "",
