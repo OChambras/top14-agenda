@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-12-13T16:21:11.380Z",
+ "misAJour": "2026-12-13T18:22:51.894Z",
  "slug": "challenge-cup",
  "nom": "Challenge Cup 2026-2027",
  "court": "Challenge Cup",
@@ -41,6 +41,22 @@
      "forme": "WW"
     },
     {
+     "id": "25920",
+     "equipe": "Perpignan",
+     "pts": 4,
+     "j": 2,
+     "g": 1,
+     "n": 0,
+     "p": 1,
+     "pour": 68,
+     "contre": 48,
+     "diff": 20,
+     "bo": 0,
+     "bd": 0,
+     "rang": 3,
+     "forme": "LW"
+    },
+    {
      "id": "25912",
      "equipe": "Bayonne",
      "pts": 4,
@@ -53,7 +69,7 @@
      "diff": -13,
      "bo": 0,
      "bd": 0,
-     "rang": 3,
+     "rang": 4,
      "forme": "WL"
     },
     {
@@ -69,40 +85,24 @@
      "diff": -5,
      "bo": 0,
      "bd": 2,
-     "rang": 4,
-     "forme": "LL"
-    },
-    {
-     "id": "25920",
-     "equipe": "Perpignan",
-     "pts": 0,
-     "j": 1,
-     "g": 0,
-     "n": 0,
-     "p": 1,
-     "pour": 14,
-     "contre": 29,
-     "diff": -15,
-     "bo": 0,
-     "bd": 0,
      "rang": 5,
-     "forme": "L"
+     "forme": "LL"
     },
     {
      "id": "167124",
      "equipe": "Zebre",
      "pts": 0,
-     "j": 1,
+     "j": 2,
      "g": 0,
      "n": 0,
-     "p": 1,
-     "pour": 21,
-     "contre": 40,
-     "diff": -19,
+     "p": 2,
+     "pour": 40,
+     "contre": 94,
+     "diff": -54,
      "bo": 0,
      "bd": 0,
      "rang": 6,
-     "forme": "L"
+     "forme": "LL"
     }
    ],
    "approximatif": true
@@ -591,10 +591,10 @@
    "horaireConnu": true,
    "dom": "Perpignan",
    "ext": "Zebre",
-   "sd": 35,
-   "se": 14,
-   "fini": false,
-   "enCours": true,
+   "sd": 54,
+   "se": 19,
+   "fini": true,
+   "enCours": false,
    "stade": "Stade Aime Giral",
    "ville": "Perpignan",
    "note": "",
