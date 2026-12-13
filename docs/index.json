@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-12-13T18:22:52.263Z",
+ "misAJour": "2026-12-13T20:20:36.545Z",
  "competitions": [
   {
    "slug": "top14",
@@ -15,7 +15,7 @@
    "nom": "Champions Cup 2026-2027",
    "court": "Coupe d'Europe",
    "matchs": 48,
-   "joues": 23,
+   "joues": 24,
    "debut": "2026-10-16T19:00Z",
    "fin": "2027-01-17T17:30Z"
   },
