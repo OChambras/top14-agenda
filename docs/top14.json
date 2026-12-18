@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-12-18T00:33:44.563Z",
+ "misAJour": "2026-12-18T18:20:14.280Z",
  "slug": "top14",
  "nom": "Top 14 2026-2027",
  "court": "Top 14",
@@ -1807,6 +1807,22 @@
    "enCours": false,
    "stade": "Stade Marcel-Deflandre",
    "ville": "La Rochelle",
+   "note": "",
+   "poule": "",
+   "journee": 14
+  },
+  {
+   "id": "605134",
+   "date": "2027-01-02T15:30Z",
+   "horaireConnu": true,
+   "dom": "Perpignan",
+   "ext": "Bordeaux",
+   "sd": null,
+   "se": null,
+   "fini": false,
+   "enCours": false,
+   "stade": "",
+   "ville": "",
    "note": "",
    "poule": "",
    "journee": 14
