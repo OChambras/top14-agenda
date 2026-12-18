@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-12-18T18:20:14.280Z",
+ "misAJour": "2026-12-18T20:17:51.392Z",
  "slug": "top14",
  "nom": "Top 14 2026-2027",
  "court": "Top 14",
@@ -3157,8 +3157,8 @@
   },
   {
    "id": "604536",
-   "date": "2027-06-05T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-06-06T19:05Z",
+   "horaireConnu": true,
    "dom": "Perpignan",
    "ext": "Stade Toulousain",
    "sd": null,
@@ -3173,8 +3173,8 @@
   },
   {
    "id": "604537",
-   "date": "2027-06-05T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-06-06T19:05Z",
+   "horaireConnu": true,
    "dom": "Bordeaux-Bègles",
    "ext": "Castres",
    "sd": null,
@@ -3189,8 +3189,8 @@
   },
   {
    "id": "604538",
-   "date": "2027-06-05T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-06-06T19:05Z",
+   "horaireConnu": true,
    "dom": "Vannes",
    "ext": "Lyon",
    "sd": null,
@@ -3205,8 +3205,8 @@
   },
   {
    "id": "604539",
-   "date": "2027-06-05T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-06-06T19:05Z",
+   "horaireConnu": true,
    "dom": "La Rochelle",
    "ext": "Montpellier",
    "sd": null,
@@ -3221,8 +3221,8 @@
   },
   {
    "id": "604540",
-   "date": "2027-06-05T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-06-06T19:05Z",
+   "horaireConnu": true,
    "dom": "Stade Français",
    "ext": "Bayonne",
    "sd": null,
@@ -3237,8 +3237,8 @@
   },
   {
    "id": "604541",
-   "date": "2027-06-05T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-06-06T19:05Z",
+   "horaireConnu": true,
    "dom": "Pau",
    "ext": "Toulon",
    "sd": null,
@@ -3253,8 +3253,8 @@
   },
   {
    "id": "604542",
-   "date": "2027-06-05T00:00Z",
-   "horaireConnu": false,
+   "date": "2027-06-06T19:05Z",
+   "horaireConnu": true,
    "dom": "Racing 92",
    "ext": "Clermont",
    "sd": null,
