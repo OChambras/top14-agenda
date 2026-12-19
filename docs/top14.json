@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-12-19T20:17:53.159Z",
+ "misAJour": "2026-12-19T22:17:47.165Z",
  "slug": "top14",
  "nom": "Top 14 2026-2027",
  "court": "Top 14",
@@ -8,6 +8,22 @@
   {
    "poule": "",
    "equipes": [
+    {
+     "id": "25922",
+     "equipe": "Stade Toulousain",
+     "pts": 34,
+     "j": 12,
+     "g": 8,
+     "n": 0,
+     "p": 4,
+     "pour": 356,
+     "contre": 288,
+     "diff": 68,
+     "bo": 0,
+     "bd": 2,
+     "rang": 1,
+     "forme": "LWWWWWWLWLWL"
+    },
     {
      "id": "270567",
      "equipe": "Pau",
@@ -21,24 +37,8 @@
      "diff": 128,
      "bo": 0,
      "bd": 1,
-     "rang": 1,
-     "forme": "WWLWWWLWWLW"
-    },
-    {
-     "id": "25922",
-     "equipe": "Stade Toulousain",
-     "pts": 33,
-     "j": 11,
-     "g": 8,
-     "n": 0,
-     "p": 3,
-     "pour": 328,
-     "contre": 256,
-     "diff": 72,
-     "bo": 0,
-     "bd": 1,
      "rang": 2,
-     "forme": "LWWWWWWLWLW"
+     "forme": "WWLWWWLWWLW"
     },
     {
      "id": "25918",
@@ -169,6 +169,22 @@
      "forme": "LLWLWLLWWLW"
     },
     {
+     "id": "25921",
+     "equipe": "Stade Français",
+     "pts": 19,
+     "j": 11,
+     "g": 4,
+     "n": 1,
+     "p": 6,
+     "pour": 247,
+     "contre": 318,
+     "diff": -71,
+     "bo": 0,
+     "bd": 1,
+     "rang": 11,
+     "forme": "WLLWLWLLDLW"
+    },
+    {
      "id": "25916",
      "equipe": "Castres",
      "pts": 19,
@@ -181,7 +197,7 @@
      "diff": -98,
      "bo": 0,
      "bd": 3,
-     "rang": 11,
+     "rang": 12,
      "forme": "WLWLLLWLLLLW"
     },
     {
@@ -197,24 +213,8 @@
      "diff": -43,
      "bo": 0,
      "bd": 2,
-     "rang": 12,
-     "forme": "LLLLLLWWDWL"
-    },
-    {
-     "id": "25921",
-     "equipe": "Stade Français",
-     "pts": 15,
-     "j": 10,
-     "g": 3,
-     "n": 1,
-     "p": 6,
-     "pour": 215,
-     "contre": 290,
-     "diff": -75,
-     "bo": 0,
-     "bd": 1,
      "rang": 13,
-     "forme": "WLLWLWLLDL"
+     "forme": "LLLLLLWWDWL"
     },
     {
      "id": "25920",
@@ -1657,10 +1657,10 @@
    "horaireConnu": true,
    "dom": "Stade Français",
    "ext": "Stade Toulousain",
-   "sd": 14,
-   "se": 0,
-   "fini": false,
-   "enCours": true,
+   "sd": 32,
+   "se": 28,
+   "fini": true,
+   "enCours": false,
    "stade": "Stade de France",
    "ville": "Saint-Denis",
    "note": "",
