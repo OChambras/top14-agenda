@@ -1,5 +1,5 @@
 {
- "misAJour": "2026-12-20T20:20:44.166Z",
+ "misAJour": "2026-12-20T22:18:38.879Z",
  "slug": "top14",
  "nom": "Top 14 2026-2027",
  "court": "Top 14",
@@ -8,6 +8,22 @@
   {
    "poule": "",
    "equipes": [
+    {
+     "id": "270567",
+     "equipe": "Pau",
+     "pts": 37,
+     "j": 12,
+     "g": 9,
+     "n": 0,
+     "p": 3,
+     "pour": 458,
+     "contre": 307,
+     "diff": 151,
+     "bo": 0,
+     "bd": 1,
+     "rang": 1,
+     "forme": "WWLWWWLWWLWW"
+    },
     {
      "id": "25922",
      "equipe": "Stade Toulousain",
@@ -21,24 +37,8 @@
      "diff": 68,
      "bo": 0,
      "bd": 2,
-     "rang": 1,
-     "forme": "LWWWWWWLWLWL"
-    },
-    {
-     "id": "270567",
-     "equipe": "Pau",
-     "pts": 33,
-     "j": 11,
-     "g": 8,
-     "n": 0,
-     "p": 3,
-     "pour": 428,
-     "contre": 300,
-     "diff": 128,
-     "bo": 0,
-     "bd": 1,
      "rang": 2,
-     "forme": "WWLWWWLWWLW"
+     "forme": "LWWWWWWLWLWL"
     },
     {
      "id": "25918",
@@ -108,17 +108,17 @@
      "id": "143737",
      "equipe": "Bordeaux-Bègles",
      "pts": 24,
-     "j": 10,
+     "j": 11,
      "g": 6,
      "n": 0,
-     "p": 4,
-     "pour": 300,
-     "contre": 223,
-     "diff": 77,
+     "p": 5,
+     "pour": 307,
+     "contre": 253,
+     "diff": 54,
      "bo": 0,
      "bd": 0,
      "rang": 7,
-     "forme": "WLWLWWWLWL"
+     "forme": "WLWLWWWLWLL"
     },
     {
      "id": "25986",
@@ -1674,9 +1674,9 @@
    "dom": "Bordeaux-Bègles",
    "ext": "Pau",
    "sd": 7,
-   "se": 7,
-   "fini": false,
-   "enCours": true,
+   "se": 30,
+   "fini": true,
+   "enCours": false,
    "stade": "Stade Matmut-Atlantique",
    "ville": "Bordeaux",
    "note": "",

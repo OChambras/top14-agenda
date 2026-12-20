@@ -1,12 +1,12 @@
 {
- "misAJour": "2026-12-20T20:20:47.620Z",
+ "misAJour": "2026-12-20T22:18:41.345Z",
  "competitions": [
   {
    "slug": "top14",
    "nom": "Top 14 2026-2027",
    "court": "Top 14",
    "matchs": 183,
-   "joues": 78,
+   "joues": 79,
    "debut": "2026-09-05T17:05Z",
    "fin": "2027-06-06T19:05Z"
   },
